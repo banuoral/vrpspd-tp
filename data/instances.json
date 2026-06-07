@@ -1,0 +1,94 @@
+{
+  "instances": [
+    {
+      "id": "VRPSPD_TP_n05_s0",
+      "n": 5,
+      "Q": 100.0,
+      "T_max": 330.0,
+      "alpha": 0.5,
+      "depot": {"x": 35.5, "y": 35.5},
+      "customers": [
+        {"id":1,"x":12.3,"y":45.6,"delivery":18.2,"pickup":12.4,"service":5.0,"weight":3},
+        {"id":2,"x":58.7,"y":22.1,"delivery":25.3,"pickup":8.7, "service":3.5,"weight":1},
+        {"id":3,"x":41.0,"y":60.8,"delivery":10.1,"pickup":20.5,"service":7.0,"weight":2},
+        {"id":4,"x":6.5, "y":30.2,"delivery":32.4,"pickup":5.3, "service":4.0,"weight":1},
+        {"id":5,"x":70.1,"y":55.3,"delivery":8.9, "pickup":15.8,"service":6.0,"weight":3}
+      ]
+    },
+    {
+      "id": "VRPSPD_TP_n10_s0",
+      "n": 10,
+      "Q": 100.0,
+      "T_max": 330.0,
+      "alpha": 0.5,
+      "depot": {"x": 35.5, "y": 35.5},
+      "customers": [
+        {"id":1, "x":12.3,"y":45.6,"delivery":18.2,"pickup":12.4,"service":5.0,"weight":3},
+        {"id":2, "x":58.7,"y":22.1,"delivery":25.3,"pickup":8.7, "service":3.5,"weight":1},
+        {"id":3, "x":41.0,"y":60.8,"delivery":10.1,"pickup":20.5,"service":7.0,"weight":2},
+        {"id":4, "x":6.5, "y":30.2,"delivery":32.4,"pickup":5.3, "service":4.0,"weight":1},
+        {"id":5, "x":70.1,"y":55.3,"delivery":8.9, "pickup":15.8,"service":6.0,"weight":3},
+        {"id":6, "x":22.4,"y":10.7,"delivery":14.6,"pickup":22.1,"service":4.5,"weight":2},
+        {"id":7, "x":63.2,"y":48.9,"delivery":20.8,"pickup":11.3,"service":5.5,"weight":1},
+        {"id":8, "x":35.1,"y":71.0,"delivery":16.5,"pickup":18.9,"service":8.0,"weight":3},
+        {"id":9, "x":48.6,"y":5.4, "delivery":28.3,"pickup":7.2, "service":3.0,"weight":2},
+        {"id":10,"x":0.8, "y":62.3,"delivery":12.7,"pickup":25.6,"service":6.5,"weight":1}
+      ]
+    },
+    {
+      "id": "VRPSPD_TP_n15_s0",
+      "n": 15,
+      "Q": 100.0,
+      "T_max": 330.0,
+      "alpha": 0.5,
+      "depot": {"x": 35.5, "y": 35.5},
+      "customers": [
+        {"id":1, "x":12.3,"y":45.6,"delivery":18.2,"pickup":12.4,"service":5.0,"weight":3},
+        {"id":2, "x":58.7,"y":22.1,"delivery":25.3,"pickup":8.7, "service":3.5,"weight":1},
+        {"id":3, "x":41.0,"y":60.8,"delivery":10.1,"pickup":20.5,"service":7.0,"weight":2},
+        {"id":4, "x":6.5, "y":30.2,"delivery":32.4,"pickup":5.3, "service":4.0,"weight":1},
+        {"id":5, "x":70.1,"y":55.3,"delivery":8.9, "pickup":15.8,"service":6.0,"weight":3},
+        {"id":6, "x":22.4,"y":10.7,"delivery":14.6,"pickup":22.1,"service":4.5,"weight":2},
+        {"id":7, "x":63.2,"y":48.9,"delivery":20.8,"pickup":11.3,"service":5.5,"weight":1},
+        {"id":8, "x":35.1,"y":71.0,"delivery":16.5,"pickup":18.9,"service":8.0,"weight":3},
+        {"id":9, "x":48.6,"y":5.4, "delivery":28.3,"pickup":7.2, "service":3.0,"weight":2},
+        {"id":10,"x":0.8, "y":62.3,"delivery":12.7,"pickup":25.6,"service":6.5,"weight":1},
+        {"id":11,"x":55.0,"y":35.0,"delivery":22.1,"pickup":14.3,"service":5.0,"weight":3},
+        {"id":12,"x":18.9,"y":58.4,"delivery":9.8, "pickup":30.1,"service":7.5,"weight":2},
+        {"id":13,"x":66.5,"y":12.7,"delivery":35.2,"pickup":4.8, "service":3.0,"weight":1},
+        {"id":14,"x":29.3,"y":44.1,"delivery":17.6,"pickup":19.2,"service":6.0,"weight":2},
+        {"id":15,"x":52.8,"y":68.0,"delivery":11.4,"pickup":23.7,"service":5.5,"weight":3}
+      ]
+    },
+    {
+      "id": "VRPSPD_TP_n20_s0",
+      "n": 20,
+      "Q": 100.0,
+      "T_max": 330.0,
+      "alpha": 0.5,
+      "depot": {"x": 35.5, "y": 35.5},
+      "customers": [
+        {"id":1, "x":12.3,"y":45.6,"delivery":18.2,"pickup":12.4,"service":5.0,"weight":3},
+        {"id":2, "x":58.7,"y":22.1,"delivery":25.3,"pickup":8.7, "service":3.5,"weight":1},
+        {"id":3, "x":41.0,"y":60.8,"delivery":10.1,"pickup":20.5,"service":7.0,"weight":2},
+        {"id":4, "x":6.5, "y":30.2,"delivery":32.4,"pickup":5.3, "service":4.0,"weight":1},
+        {"id":5, "x":70.1,"y":55.3,"delivery":8.9, "pickup":15.8,"service":6.0,"weight":3},
+        {"id":6, "x":22.4,"y":10.7,"delivery":14.6,"pickup":22.1,"service":4.5,"weight":2},
+        {"id":7, "x":63.2,"y":48.9,"delivery":20.8,"pickup":11.3,"service":5.5,"weight":1},
+        {"id":8, "x":35.1,"y":71.0,"delivery":16.5,"pickup":18.9,"service":8.0,"weight":3},
+        {"id":9, "x":48.6,"y":5.4, "delivery":28.3,"pickup":7.2, "service":3.0,"weight":2},
+        {"id":10,"x":0.8, "y":62.3,"delivery":12.7,"pickup":25.6,"service":6.5,"weight":1},
+        {"id":11,"x":55.0,"y":35.0,"delivery":22.1,"pickup":14.3,"service":5.0,"weight":3},
+        {"id":12,"x":18.9,"y":58.4,"delivery":9.8, "pickup":30.1,"service":7.5,"weight":2},
+        {"id":13,"x":66.5,"y":12.7,"delivery":35.2,"pickup":4.8, "service":3.0,"weight":1},
+        {"id":14,"x":29.3,"y":44.1,"delivery":17.6,"pickup":19.2,"service":6.0,"weight":2},
+        {"id":15,"x":52.8,"y":68.0,"delivery":11.4,"pickup":23.7,"service":5.5,"weight":3},
+        {"id":16,"x":8.2, "y":17.5,"delivery":24.9,"pickup":10.6,"service":4.0,"weight":1},
+        {"id":17,"x":44.7,"y":52.3,"delivery":13.3,"pickup":27.4,"service":6.5,"weight":2},
+        {"id":18,"x":71.0,"y":30.8,"delivery":19.7,"pickup":16.1,"service":5.0,"weight":3},
+        {"id":19,"x":26.1,"y":65.9,"delivery":8.5, "pickup":33.2,"service":7.0,"weight":1},
+        {"id":20,"x":60.4,"y":8.3, "delivery":30.6,"pickup":9.4, "service":3.5,"weight":2}
+      ]
+    }
+  ]
+}

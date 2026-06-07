@@ -1,0 +1,9 @@
+# VRPSPD-TP — Gerekli Paketler
+# Python 3.9+ gereklidir
+
+# Zorunlu (standart kütüphaneler — ek kurulum gerekmez):
+# math, random, json, logging, dataclasses, time, os, sys, argparse, pathlib
+
+# İsteğe bağlı — Gurobi kesin çözüm (yalnızca n ≤ 20):
+# Akademik lisans: https://www.gurobi.com/academia/academic-program-and-licenses/
+gurobipy>=10.0
